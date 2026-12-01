@@ -1,0 +1,49 @@
+body {
+  background-color: #122659; /* Cor de fundo ciano igual à foto */
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+h1 span {
+  border: 2px solid #395eb4;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.subtitulo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+strong {
+  color: #395eb4;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 450px; /* Controla o tamanho da imagem no centro */
+  height: auto;
+  margin: 30px auto;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+footer strong {
+  color: #395eb4;
+}
+
+button {
+  padding: 4px 10px;
+  cursor: pointer;
+}
